@@ -9,8 +9,8 @@
 [![YouTube](https://img.shields.io/badge/YouTube-Smarty%20Van-red?logo=youtube&logoColor=white)](https://www.youtube.com/@SmartyVan)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-donate-yellow.svg)](https://www.buymeacoffee.com/smartyvan)
 
-### 📺 Watch the [YouTube video](https://youtu.be/u5Y53qbnHd8) about this project:
-[<img width="350" alt="This $70 Home Assistant Dashboard Isn't a Tablet" src="https://img.youtube.com/vi/u5Y53qbnHd8/maxresdefault.jpg"/>](https://youtu.be/u5Y53qbnHd8)
+### 📺 Watch the [YouTube video](https://youtu.be/W1GCiaXZdEQ) about this project:
+[<img width="350" alt="This $70 Home Assistant Dashboard Isn't a Tablet" src="https://img.youtube.com/vi/W1GCiaXZdEQ/maxresdefault.jpg"/>](https://youtu.be/W1GCiaXZdEQ)
 
 A playbook for building your own Home Assistant dashboard as **firmware** on an ESP32-P4 touch screen, with an AI
 coding agent doing the design, the code, the testing and the updates. No tablet, no Android, no browser, no kiosk
