@@ -1,7 +1,5 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SmartyVan/ai-hass-dashboard/main/assets/smarty-van-cream.png">
-  <img width="300" alt="Smarty Van" src="https://raw.githubusercontent.com/SmartyVan/ai-hass-dashboard/main/assets/smarty-van-ink.png"/>
-</picture>
+<img width="300" alt="Smarty Van" src="https://raw.githubusercontent.com/SmartyVan/ai-hass-dashboard/main/assets/smarty-van-ink.png#gh-light-mode-only"/>
+<img width="300" alt="Smarty Van" src="https://raw.githubusercontent.com/SmartyVan/ai-hass-dashboard/main/assets/smarty-van-cream.png#gh-dark-mode-only"/>
 
 
 # AI Home Assistant dashboard by [SmartyVan](https://www.youtube.com/@SmartyVan)
